@@ -1,7 +1,7 @@
 name: Build Telcohauz Android APK
 on:
   push:
-    branches: [main]
+    branches: [main, repair/android-sdk-20261206]
     paths:
       - "android-build-source.b64"
       - ".github/workflows/build-apk.yml"
